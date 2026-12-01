@@ -5,7 +5,7 @@ import { join } from "node:path";
 // 1024x1024 JPEG, written to /output/entry.png. The gate allows a whole
 // PNG or JPEG, at most 1 MiB and 1024 by 1024 pixels. The robot holds the
 // cup with both hands and the steam curls up past its face, so the subject
-// reads at a glance even at icon size.
+// reads at a glance even at icon size. Revised once for the comment.
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outputDir, { recursive: true });
 
