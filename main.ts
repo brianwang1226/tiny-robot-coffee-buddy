@@ -3,7 +3,9 @@ import { join } from "node:path";
 
 // Tiny robot buddy holding a cup of coffee: an AI-generated picture,
 // 1024x1024 JPEG, written to /output/entry.png. The gate allows a whole
-// PNG or JPEG, at most 1 MiB and 1024 by 1024 pixels.
+// PNG or JPEG, at most 1 MiB and 1024 by 1024 pixels. The robot holds the
+// cup with both hands and the steam curls up past its face, so the subject
+// reads at a glance even at icon size.
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outputDir, { recursive: true });
 
